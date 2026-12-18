@@ -14,7 +14,7 @@
   <a href="#quick-start"><strong>Quick start</strong></a> ·
   <a href="#use-it-from-an-ai-agent-mcp"><strong>MCP server</strong></a> ·
   <a href="#the-open-event-record"><strong>Event record</strong></a> ·
-  <a href="https://github.com/mihirkavi/structured-event-feeds"><strong>Sibling: structured-event-feeds</strong></a> ·
+  <a href="https://github.com/mihirkavi/StructuredEventFeeds"><strong>Sibling: structured-event-feeds</strong></a> ·
   <a href="#honest-status"><strong>Status</strong></a>
 </p>
 
@@ -22,7 +22,7 @@
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-1d1424?style=flat-square"></a>
   <img alt="TypeScript and MCP" src="https://img.shields.io/badge/TypeScript%20%C2%B7%20MCP-ff5a3c?style=flat-square">
   <img alt="Status: v0.1" src="https://img.shields.io/badge/status-v0.1-ffb020?style=flat-square">
-  <a href="https://github.com/mihirkavi/luma-discovery/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/mihirkavi/luma-discovery/ci.yml?branch=main&style=flat-square&color=1d1424&label=CI"></a>
+  <a href="https://github.com/mihirkavi/LumaDiscovery/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/mihirkavi/LumaDiscovery/ci.yml?branch=main&style=flat-square&color=1d1424&label=CI"></a>
 </p>
 
 <p align="center">
@@ -62,7 +62,7 @@ Requires Node 22.13+ (or any bundler that compiles TypeScript, such as Wrangler,
 **Try it in 30 seconds** (no account, no key):
 
 ```bash
-git clone https://github.com/mihirkavi/luma-discovery && cd luma-discovery
+git clone https://github.com/mihirkavi/LumaDiscovery && cd luma-discovery
 npm install
 npx tsx scripts/nearby.ts 37.7749 -122.4194 3   # latitude, longitude, days ahead
 ```
@@ -70,7 +70,7 @@ npx tsx scripts/nearby.ts 37.7749 -122.4194 3   # latitude, longitude, days ahea
 **Use it as a library:**
 
 ```bash
-npm install github:mihirkavi/luma-discovery
+npm install github:mihirkavi/LumaDiscovery
 ```
 
 ```ts
@@ -109,7 +109,7 @@ Both tools are annotated read-only. The server tells the model that event text i
 
 ## The open event record
 
-Every result uses the same small, provider-neutral shape as [structured-event-feeds](https://github.com/mihirkavi/structured-event-feeds) (ICS feeds, Meetup, Eventbrite), so you can mix sources or swap adapters without changing your code.
+Every result uses the same small, provider-neutral shape as [structured-event-feeds](https://github.com/mihirkavi/StructuredEventFeeds) (ICS feeds, Meetup, Eventbrite), so you can mix sources or swap adapters without changing your code.
 
 | Field | Example |
 | --- | --- |

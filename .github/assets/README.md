@@ -12,7 +12,7 @@ Images used by the repository's root `README.md`.
 - **Type:** Bricolage Grotesque for display, JetBrains Mono for labels and code.
 - **Colours:** coral `#ff5a3c`, amber `#ffb020`, plum `#5a2a7e`, ink `#1d1424`, cream `#fff6ec` (dark: `#170f1d` background).
 - **Motif:** a map with search-radius rings around the demo coordinates and pins labelled with the record's registration states.
-- **Family:** a sibling of [structured-event-feeds](https://github.com/mihirkavi/structured-event-feeds), which shares the type families with a condensed width, a teal palette and a calendar motif. Luma's own branding is deliberately not used; this is not an official Luma project.
+- **Family:** a sibling of [structured-event-feeds](https://github.com/mihirkavi/StructuredEventFeeds), which shares the type families with a condensed width, a teal palette and a calendar motif. Luma's own branding is deliberately not used; this is not an official Luma project.
 - Badges use the same hex colours.
 
 Notes for agents and contributors:

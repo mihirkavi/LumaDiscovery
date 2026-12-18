@@ -3,7 +3,7 @@ import type { DiscoveredEvent, RegistrationAvailability } from './types.js';
 export type * from './types.js';
 
 const DEFAULT_BASE_URL = 'https://api.lu.ma';
-const DEFAULT_USER_AGENT = 'luma-discovery/0.1 (+https://github.com/mihirkavi/luma-discovery)';
+const DEFAULT_USER_AGENT = 'luma-discovery/0.1 (+https://github.com/mihirkavi/LumaDiscovery)';
 const MAX_PAGE_SIZE = 50;
 
 export interface LumaClientOptions {
